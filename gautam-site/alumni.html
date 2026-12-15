@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alumni | Gautam High School, Proddatur</title>
+<meta name="description" content="Meet the alumni of Gautam High School, Proddatur (est. 1983). Browse alumni by batch and submit your own profile.">
+<link rel="icon" type="image/jpeg" href="images/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+var DEMO={
+  'hero.jpg':'https://picsum.photos/seed/gautam-hero/1600/900',
+  'welcome.jpg':'https://picsum.photos/seed/gautam-welcome/900/700',
+  'campus.jpg':'https://picsum.photos/seed/gautam-campus/900/700',
+  'students.jpg':'https://picsum.photos/seed/gautam-students/900/600',
+  'stage1.jpg':'https://picsum.photos/seed/gautam-s1/600/400',
+  'stage2.jpg':'https://picsum.photos/seed/gautam-s2/600/400',
+  'stage3.jpg':'https://picsum.photos/seed/gautam-s3/600/400',
+  'stage4.jpg':'https://picsum.photos/seed/gautam-s4/600/400',
+  'gallery1.jpg':'https://picsum.photos/seed/gautam-g1/400/260',
+  'gallery2.jpg':'https://picsum.photos/seed/gautam-g2/400/260',
+  'gallery3.jpg':'https://picsum.photos/seed/gautam-g3/400/260',
+  'gallery4.jpg':'https://picsum.photos/seed/gautam-g4/400/260',
+  'gallery5.jpg':'https://picsum.photos/seed/gautam-g5/400/260',
+  'gallery6.jpg':'https://picsum.photos/seed/gautam-g6/400/260',
+  'achiever1.jpg':'https://randomuser.me/api/portraits/women/44.jpg',
+  'achiever2.jpg':'https://randomuser.me/api/portraits/men/46.jpg',
+  'achiever3.jpg':'https://randomuser.me/api/portraits/women/65.jpg',
+  'featured.jpg':'https://randomuser.me/api/portraits/men/75.jpg',
+  'alumni1.jpg':'https://randomuser.me/api/portraits/men/32.jpg',
+  'alumni2.jpg':'https://randomuser.me/api/portraits/men/52.jpg',
+  'alumni3.jpg':'https://randomuser.me/api/portraits/women/26.jpg',
+  'alumni4.jpg':'https://randomuser.me/api/portraits/men/67.jpg',
+  'alumni5.jpg':'https://randomuser.me/api/portraits/women/68.jpg',
+  'alumni6.jpg':'https://randomuser.me/api/portraits/men/22.jpg'
+};
+function imgFb(el){
+  var name=(el.getAttribute('src')||'').split('/').pop();
+  if(!el.dataset.tried&&DEMO[name]){el.dataset.tried=1;el.src=DEMO[name];}
+  else{el.remove();}
+}
+</script>
+</head>
+<body>
+<div class="topbar">
+  <span>📞 <a href="tel:+918564255074">(08564) 255074</a></span>
+  <span>📍 Co-Operative Colony, Sai Kuteer Road, Proddatur – 516360</span>
+</div>
+
+<header class="nav">
+  <a href="index.html#home" class="brand">
+    <span class="logo"><img src="images/logo.jpeg" alt="Gautam High School logo"></span>
+    <span class="brand-text"><b>Gautam High School</b><small>Proddatur • Est. 1983</small></span>
+  </a>
+  <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('open')">☰</button>
+  <nav>
+    <a href="index.html#about">About Us</a>
+    <details class="nav-dropdown">
+      <summary>Academics</summary>
+      <div class="dropdown-menu">
+        <a href="index.html#academics">Programme Overview</a>
+        <a href="index.html#pre-primary">Pre-primary</a>
+        <a href="index.html#primary">Primary</a>
+        <a href="index.html#high-school">High School</a>
+        <a href="index.html#olympiad">Olympiad Track</a>
+      </div>
+    </details>
+    <a href="index.html#beyond">Beyond Academics</a>
+    <a href="index.html#campus">Infrastructure</a>
+    <a href="index.html#achievers">Achievers</a>
+    <a href="alumni.html" aria-current="page">Alumni</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="index.html#enquire" class="btn small">Enquire Now</a>
+  </nav>
+</header>
+
+<section class="a-hero" id="home">
+  <p class="crumb"><a href="index.html">Home</a> › Alumni</p>
+  <p class="tag">Alumni Network</p>
+  <h1>Once a Gautamite, <span>Always a Gautamite</span></h1>
+  <p>Since 1983, our students have gone on to serve Proddatur, Andhra Pradesh and the world. Meet the alumni who carry the Gautam name forward, and add your own story.</p>
+  <a href="#join" class="btn">Join the Alumni Network</a>
+  <a href="#directory" class="btn ghost">Browse Alumni</a>
+</section>
+
+<div class="a-stats">
+  <div><b>1983</b><span>Founded</span></div>
+  <div><b>40+</b><span>Batches</span></div>
+  <div><b>XXXX+</b><span>Alumni (edit)</span></div>
+  <div><b>XX+</b><span>Cities &amp; countries (edit)</span></div>
+</div>
+
+<section class="sec">
+  <p class="tag center">Distinguished Alumnus</p>
+  <h2 class="center">Alumni of the Year</h2>
+  <div class="feat">
+    <div class="photo"><span class="ini">AN</span><img src="images/alumni/featured.jpg" alt="Featured alumnus" onerror="imgFb(this)"></div>
+    <div>
+      <small>BATCH OF 19XX</small>
+      <h3>Alumnus Full Name</h3>
+      <p style="color:#777;font-size:14px">Designation, Organisation, City</p>
+      <blockquote>Write a short quote in the alumnus's own words about what Gautam High School meant to them.</blockquote>
+      <a href="#join" class="btn">Share Your Story</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="directory">
+  <p class="tag center">Alumni Directory</p>
+  <h2 class="center">Our Alumni</h2>
+  <p class="lead center">Every profile here is verified by the school before it is published.</p>
+  <div class="batch-tools">
+    <div>
+      <h3>Explore your batch</h3>
+      <p>Choose your passing year to see the alumni from your batch, or submit details for a new batch.</p>
+    </div>
+    <div class="batch-actions">
+      <label class="sr-only" for="batch-year">Passing year</label>
+      <select id="batch-year">
+        <option value="">Choose passing year</option>
+      </select>
+      <button class="btn small" id="see-batch" type="button">See Whole Batch</button>
+      <details class="add-batch">
+        <summary class="btn small">Add Batch</summary>
+        <form class="card batch-form" onsubmit="return sendBatch(event)">
+          <h3>Submit a New Batch</h3>
+          <input name="year" type="number" min="1983" placeholder="Year of passing (e.g. 2004)" required>
+          <input name="batchName" placeholder="Batch name (optional)">
+          <input name="contactName" placeholder="Contact person's name" required>
+          <div class="row">
+            <input name="email" type="email" placeholder="Contact email" required>
+            <input name="phone" type="tel" placeholder="Mobile number">
+          </div>
+          <textarea name="members" rows="3" placeholder="Names of batchmates to include"></textarea>
+          <button class="btn" type="submit">Email Batch Details</button>
+          <small>Opens your email app to send the batch details to the school for verification.</small>
+        </form>
+      </details>
+    </div>
+    <p class="batch-status" id="batch-status" role="status">Select a passing year to view that batch.</p>
+  </div>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all">All Batches</button>
+    <button data-f="1980s">1980s</button>
+    <button data-f="1990s">1990s</button>
+    <button data-f="2000s">2000s</button>
+    <button data-f="2010s">2010s</button>
+    <button data-f="2020s">2020s</button>
+  </div>
+  <input class="search" id="q" type="search" placeholder="Search by name, profession or city…">
+  <div class="grid g3" id="list">
+    <article class="acard" data-dec="1980s" data-batch-year="1989"><div class="photo"><span class="batch">Batch 1989</span><span class="ini">A</span><img src="images/alumni/alumni1.jpg" alt="" onerror="imgFb(this)"></div><div class="body"><h3>Alumnus Name</h3><div class="role">Doctor · Hospital Name, Hyderabad</div><p>One or two lines about the alumnus and what they are doing today.</p></div></article>
+    <article class="acard" data-dec="1990s" data-batch-year="1996"><div class="photo"><span class="batch">Batch 1996</span><span class="ini">B</span><img src="images/alumni/alumni2.jpg" alt="" onerror="imgFb(this)"></div><div class="body"><h3>Alumnus Name</h3><div class="role">Engineer · Company Name, Bengaluru</div><p>One or two lines about the alumnus and what they are doing today.</p></div></article>
+    <article class="acard" data-dec="1990s" data-batch-year="1999"><div class="photo"><span class="batch">Batch 1999</span><span class="ini">C</span><img src="images/alumni/alumni3.jpg" alt="" onerror="imgFb(this)"></div><div class="body"><h3>Alumnus Name</h3><div class="role">Government Officer · Department, Kadapa</div><p>One or two lines about the alumnus and what they are doing today.</p></div></article>
+    <article class="acard" data-dec="2000s" data-batch-year="2004"><div class="photo"><span class="batch">Batch 2004</span><span class="ini">D</span><img src="images/alumni/alumni4.jpg" alt="" onerror="imgFb(this)"></div><div class="body"><h3>Alumnus Name</h3><div class="role">Entrepreneur · Business Name, Proddatur</div><p>One or two lines about the alumnus and what they are doing today.</p></div></article>
+    <article class="acard" data-dec="2000s" data-batch-year="2008"><div class="photo"><span class="batch">Batch 2008</span><span class="ini">E</span><img src="images/alumni/alumni5.jpg" alt="" onerror="imgFb(this)"></div><div class="body"><h3>Alumnus Name</h3><div class="role">Teacher · School Name, Chennai</div><p>One or two lines about the alumnus and what they are doing today.</p></div></article>
+    <article class="acard" data-dec="2010s" data-batch-year="2015"><div class="photo"><span class="batch">Batch 2015</span><span class="ini">F</span><img src="images/alumni/alumni6.jpg" alt="" onerror="imgFb(this)"></div><div class="body"><h3>Alumnus Name</h3><div class="role">Software Developer · Company, Pune</div><p>One or two lines about the alumnus and what they are doing today.</p></div></article>
+  </div>
+  <p class="empty" id="empty">No alumni match your search yet.</p>
+</section>
+
+<section class="sec" id="join">
+  <div class="join">
+    <div>
+      <p class="tag">Join the Network</p>
+      <h2>Are you a Gautam High School alumnus?</h2>
+      <p>Submit your details and the school will verify and publish your profile on this page.</p>
+      <ol class="steps">
+        <li>Fill in the alumni form with your batch, profession and a photo.</li>
+        <li>The school administration verifies your details manually.</li>
+        <li>Once verified, your profile is published in the alumni directory.</li>
+      </ol>
+    </div>
+    <form class="card jform" onsubmit="return sendAlumni(event)">
+      <h3 style="color:var(--b)">Alumni Profile Form</h3>
+      <div class="row"><input name="name" placeholder="Full Name" required><input name="batch" placeholder="Year of passing (e.g. 2004)" required></div>
+      <div class="row"><input name="phone" type="tel" placeholder="Mobile Number" required><input name="email" type="email" placeholder="Email"></div>
+      <input name="role" placeholder="Current profession / designation">
+      <input name="org" placeholder="Organisation &amp; city">
+      <textarea name="msg" rows="3" placeholder="Your message to the school / current students"></textarea>
+      <button class="btn" type="submit">Submit Profile</button>
+      <small style="color:#888;font-size:11px">Opens your email app to send to the school. Please attach a clear photo of yourself.</small>
+    </form>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="fgrid">
+    <div>
+      <div class="brand light"><span class="logo"><img src="images/logo.jpeg" alt="Gautam High School logo"></span><span class="brand-text"><b>Gautam High School</b><small>Proddatur</small></span></div>
+      <p>Committed to providing quality education that empowers students to achieve their full potential and become future leaders.</p>
+    </div>
+    <div>
+      <h4>Contact Us</h4>
+      <p>📍 Co-Operative Colony, Sai Kuteer Road, Proddatur – 516360, Kadapa District, Andhra Pradesh</p>
+      <p>📞 <a href="tel:+918564255074">(08564) 255074</a></p>
+      <p>✉️ <a href="mailto:info@gautamhighschool.in">info@gautamhighschool.in</a></p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <p><a href="index.html#about">About Us</a></p>
+      <p><a href="index.html#academics">Academics</a></p>
+      <p><a href="alumni.html">Alumni</a></p>
+      <p><a href="index.html#enquire">Admission Enquiry</a></p>
+    </div>
+    <div class="map"><iframe title="Gautam High School location" loading="lazy" src="https://maps.google.com/maps?q=Gowtham+High+School+Sai+Kuteer+Road+Proddatur&amp;output=embed"></iframe></div>
+  </div>
+  <p class="copy">© 2026 Gautam High School, Proddatur. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+var cards=[].slice.call(document.querySelectorAll('#list .acard')),cur='all',activeBatchYear='all';
+var batchSelect=document.getElementById('batch-year');
+cards.forEach(function(card){
+  var year=card.dataset.batchYear;
+  if(!year||[].some.call(batchSelect.options,function(option){return option.value===year;}))return;
+  var option=document.createElement('option');
+  option.value=year;
+  option.textContent='Batch of '+year;
+  batchSelect.appendChild(option);
+});
+function apply(){
+  var query=document.getElementById('q').value.toLowerCase(),visible=0;
+  cards.forEach(function(card){
+    var match=(cur==='all'||card.dataset.dec===cur)&&
+      (activeBatchYear==='all'||card.dataset.batchYear===activeBatchYear)&&
+      card.textContent.toLowerCase().indexOf(query)>-1;
+    card.style.display=match?'':'none';
+    if(match)visible++;
+  });
+  document.getElementById('empty').style.display=visible?'none':'block';
+}
+document.getElementById('filters').addEventListener('click',function(event){
+  if(event.target.tagName!=='BUTTON')return;
+  [].forEach.call(this.children,function(button){button.classList.remove('on')});
+  event.target.classList.add('on');
+  cur=event.target.dataset.f;
+  activeBatchYear='all';
+  batchSelect.value='';
+  document.getElementById('batch-status').textContent='Select a passing year to view that batch.';
+  apply();
+});
+document.getElementById('q').addEventListener('input',apply);
+document.getElementById('see-batch').addEventListener('click',function(){
+  if(!batchSelect.value){
+    document.getElementById('batch-status').textContent='Choose a passing year first.';
+    batchSelect.focus();
+    return;
+  }
+  activeBatchYear=batchSelect.value;
+  cur='all';
+  [].forEach.call(document.querySelectorAll('#filters button'),function(button){
+    button.classList.toggle('on',button.dataset.f==='all');
+  });
+  var batchLabel='Batch of '+activeBatchYear;
+  document.getElementById('batch-status').textContent='Showing listed alumni from '+batchLabel+'.';
+  apply();
+  document.getElementById('list').scrollIntoView({behavior:'smooth',block:'start'});
+});
+function sendAlumni(event){
+  event.preventDefault();
+  var form=event.target,encode=encodeURIComponent;
+  var body="Alumni Profile Submission%0D%0A%0D%0AName: "+encode(form.name.value)+"%0D%0ABatch: "+encode(form.batch.value)+
+    "%0D%0AMobile: "+encode(form.phone.value)+"%0D%0AEmail: "+encode(form.email.value)+"%0D%0AProfession: "+encode(form.role.value)+
+    "%0D%0AOrganisation/City: "+encode(form.org.value)+"%0D%0AMessage: "+encode(form.msg.value)+"%0D%0A%0D%0A(Photo attached)";
+  location.href="mailto:info@gautamhighschool.in?subject=Alumni%20Profile%20Submission&body="+body;
+  return false;
+}
+function sendBatch(event){
+  event.preventDefault();
+  var form=event.target,encode=encodeURIComponent;
+  var body="New Alumni Batch Submission%0D%0A%0D%0APassing Year: "+encode(form.year.value)+
+    "%0D%0ABatch Name: "+encode(form.batchName.value)+"%0D%0AContact Person: "+encode(form.contactName.value)+
+    "%0D%0AContact Email: "+encode(form.email.value)+"%0D%0AMobile: "+encode(form.phone.value)+
+    "%0D%0ABatchmates: "+encode(form.members.value);
+  location.href="mailto:info@gautamhighschool.in?subject=New%20Alumni%20Batch%20Submission&body="+body;
+  return false;
+}
+</script>
+</body>
+</html>
